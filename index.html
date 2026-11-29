@@ -44,8 +44,8 @@
       </figure>
       <p class="eyebrow" >Ci sposiamo!</p>
       <!-- TODO: data del matrimonio -->
-      <p class="hero-date">15 · 06 · 2027</p>
-      <p class="hero-text">Saremmo felici di condividere con voi la gioia di questo giorno.</p>
+      <p class="hero-date">15 · 05 · 2027</p>
+      <p class="hero-text">Siamo felici di condividere con voi la gioia di questo giorno.</p>
 
       <!-- Countdown: modifica data-date con data e ora della cerimonia (formato AAAA-MM-GGTHH:MM) -->
       <!-- <div class="countdown" data-date="2027-06-15T11:30:00" aria-live="polite">
@@ -60,16 +60,16 @@
     <!-- ===================== PROGRAMMA ===================== -->
     <section id="programma" class="section">
       <h2>Programma</h2>
-      <p class="lead">Ecco come si svolgerà la giornata.</p>
+      <!-- <p class="lead">Ecco come si svolgerà la giornata.</p> -->
 
       <div class="events">
         <article class="event">
-          <p class="event-time">11:00</p>
+          <p class="event-time">10:30</p>
           <h3>Santa Messa</h3>
           <!-- TODO: nome e indirizzo della chiesa -->
-          <p class="event-place">Chiesa del Sacro Cuore Immacolato di Maria </p>
+          <p class="event-place">Chiesa di Brembo </p>
           <p class="event-address">Via Via Pesenti, 50, 24044 Dalmine (BG)</p>
-          <p class="event-note"> Vi chiediamo di arrivare 15 minuti prima dell'inizio.</p>
+          <!-- <p class="event-note"> Vi chiediamo di arrivare 15 minuti prima dell'inizio.</p> -->
         </article>
 
         <img class="divider divider--small" src="statics/images/fiori.svg" alt="" aria-hidden="true">
@@ -105,7 +105,7 @@
       <div class="places">
         <article class="place">
           <h3>La chiesa</h3>
-          <p>Chiesa del Sacro Cuore Immacolato di Maria<br>Via Via Pesenti, 50, 24044 Dalmine (BG)</p>
+          <p>Chiesa di Brembo <br>Via Via Pesenti, 50, 24044 Dalmine (BG)</p>
           <!-- TODO: sostituisci "Chiesa+...+Città" con l'indirizzo reale (spazi = +) -->
           <div class="map">
             <iframe title="Mappa della chiesa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
@@ -116,7 +116,7 @@
           <div class="info-box">
             <h4>Parcheggio</h4>
             <!-- TODO -->
-            <p>Parcheggio gratuito in [Piazza / Via], a circa 2 minuti a piedi dalla chiesa.</p>
+            <p>Parcheggio gratuito dell'oratorio di Brembo, e altri a circa 2 minuti a piedi dalla chiesa.</p>
           </div>
         </article>
 
@@ -148,16 +148,16 @@
         <div>
           <dt>Conferma della presenza</dt>
           <dd>Vi chiediamo gentilmente di confermare la vostra presenza entro il 
-            <strong>01 maggio 2027</strong></dd>
+            <strong>25 Aprile 2027</strong></dd>
         </div>
-        <div>
+        <!-- <div>
           <dt>Dress code</dt>
           <dd>Elegante. Le signore sono pregate di evitare il bianco.</dd>
         </div>
         <div>
           <dt>Bambini</dt>
           <dd>I bambini sono i benvenuti: segnalatecelo così prepareremo un menù dedicato.</dd>
-        </div>
+        </div> -->
         <!-- <div>
           <dt>Dove dormire</dt>
           <dd>[Hotel / B&amp;B convenzionati vicino alla location: nome, telefono.]</dd>
@@ -167,7 +167,7 @@
 
     <!-- ===================== Presenza ===================== -->
     <section id="presenza" class="section">
-      <h2>Conferma la presenza <strong>1 maggio 2027</strong></h2>
+      <h2>Conferma la presenza <strong>25 Aprile 2027</strong></h2>
       <p class="lead">Avete allergie, intolleranze o esigenze alimentari particolari?
         Compilate il modulo, ci penseremo noi.</p>
       <div class="center">
@@ -191,39 +191,23 @@
     <section id="regalo" class="section section--alt">
       <h2>Lista nozze</h2>
       <p class="lead">La vostra presenza è il regalo più bello.
-        Se desiderate farci un dono, potete contribuire al nostro [viaggio di nozze].</p>
+        Se desiderate farci un dono, potete contribuire a non sappiamo ancora bene cosa.</p>
 
       <div class="iban-card">
         <p class="iban-label">Intestato a</p>
         <!-- TODO -->
-        <p class="iban-holder">Irene [Cognome] e Nicola [Cognome]</p>
+        <p class="iban-holder">Irene Arnoldi e Nicola Rodeschini </p>
         <p class="iban-label">IBAN</p>
-        <p class="iban" id="iban">IT00 X000 0000 0000 0000 0000 000</p>
+        <p class="iban" id="iban">IT68A0366901600817886493023</p>
+        <p class="iban-bic_swift">REVOITM2</p>
         <button class="btn btn--small" type="button" data-copy="#iban">Copia IBAN</button>
-        <p class="iban-label">Causale</p>
-        <p>Regalo di nozze Irene &amp; Nicola</p>
+        <!-- <p class="iban-label">Causale</p>
+        <p>Regalo di nozze Irene &amp; Nicola</p> -->
       </div>
     </section>
 
     <!-- ===================== CONTATTI ===================== -->
-    <section id="contatti" class="section">
-      <h2>Contatti</h2>
-      <p class="lead">Per qualsiasi domanda non esitate a scriverci o chiamarci.</p>
-      <div class="contacts">
-        <!-- TODO: numeri di telefono (nel link: solo cifre con prefisso, es. 393331234567) -->
-        <div class="contact">
-          <h3>Irene</h3>
-          <a href="tel:+390000000000">+39 000 000 0000</a>
-          <a href="https://wa.me/390000000000" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-        <div class="contact">
-          <h3>Nicola</h3>
-          <a href="tel:+390000000000">+39 000 000 0000</a>
-          <a href="https://wa.me/390000000000" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </div>
-    </section>
-
+    
     <!-- ===================== CHIUSURA ===================== -->
     <img class="divider" src="statics/images/fiori.svg" alt="" aria-hidden="true">
 
